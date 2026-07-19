@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Google AI"
+rootProject.name = "Cat vs Dog"
 include(":app")

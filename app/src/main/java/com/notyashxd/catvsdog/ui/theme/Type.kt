@@ -1,4 +1,4 @@
-package com.notyashxd.googleai.ui.theme
+package com.notyashxd.catvsdog.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

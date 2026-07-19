@@ -1,4 +1,4 @@
-package com.notyashxd.googleai.ui.theme
+package com.notyashxd.catvsdog.ui.theme
 
 import android.app.Activity
 import android.os.Build
@@ -34,7 +34,7 @@ private val LightColorScheme = lightColorScheme(
 )
 
 @Composable
-fun GoogleAITheme(
+fun CatVsDogTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     // Dynamic color is available on Android 12+
     dynamicColor: Boolean = true,

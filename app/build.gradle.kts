@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.notyashxd.googleai"
+    namespace = "com.notyashxd.catvsdog"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.notyashxd.googleai"
+        applicationId = "com.notyashxd.catvsdog"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

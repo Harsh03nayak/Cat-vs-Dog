@@ -1,4 +1,4 @@
-package com.notyashxd.googleai
+package com.notyashxd.catvsdog
 
 import android.Manifest
 import android.content.Intent
